@@ -1,1 +1,1 @@
-Welcome to the inventory wiki!
+Welcome to the `inventory` wiki!
